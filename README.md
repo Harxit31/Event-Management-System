@@ -1,27 +1,29 @@
-# Event-Management-System
+# Event Management System
 
-A web application for creating, managing, and tracking events, attendees, and schedules.
+A full-stack web application designed to simplify creating, managing, and tracking events, attendee registrations, and schedules. Built as a student project to practice end-to-end web development, role-based access control, and database management.
 
 ## Features
 
-- Create, edit, and delete events (date, time, venue, capacity)
-- Attendee registration and RSVP tracking
-- Role-based access (Admin / Organizer / Attendee)
-- Search and filter upcoming or past events
-- Notifications or ticketing workflow *(optional)*
+- **Event Management:** Create, edit, and delete events with details like date, time, venue, and attendee capacity.
+- **Registration & RSVP Tracking:** Allow attendees to register for events and track real-time RSVP counts.
+- **Role-Based Access Control (RBAC):** Dedicated permissions and workflows for Admins, Organizers, and Attendees.
+- **Search & Filtering:** Quickly browse and filter upcoming or past events.
+- **Notifications / Ticketing:** *(Optional)* Automated confirmations or ticket generation for registered users.
 
 ## Tech Stack
 
-- **Frontend:** <!-- e.g., React, Next.js, HTML/CSS/JS -->
-- **Backend:** <!-- e.g., Node.js/Express, Django, Spring Boot -->
-- **Database:** <!-- e.g., PostgreSQL, MongoDB, MySQL -->
-- **Auth:** <!-- e.g., JWT, OAuth, Session-based -->
+- **Frontend:** [e.g., React, HTML/CSS/JavaScript]
+- **Backend:** [e.g., Node.js / Express, Django, Spring Boot]
+- **Database:** [e.g., PostgreSQL, MongoDB, MySQL]
+- **Authentication:** [e.g., JWT, Session-based, OAuth]
 
 ## Getting Started
 
 ### Prerequisites
 
-- <!-- e.g., Node.js >= 18, Python 3.11+, Docker -->
+- [e.g., Node.js >= 18 / Python 3.11+ / Java 17+]
+- [e.g., Git]
+- [e.g., MongoDB or PostgreSQL running locally]
 
 ### Installation
 
